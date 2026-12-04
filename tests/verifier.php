@@ -1,3 +1,4 @@
+// Codde qui automatise les test pour la CI
 <?php
 $html = file_get_contents(__DIR__ . '/../index.html');
 $css = file_get_contents(__DIR__ . '/../style.css');
