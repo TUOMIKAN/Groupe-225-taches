@@ -1,3 +1,4 @@
+// Script de gestion de la liste de tâches
 const champ = document.getElementById("nouvelle-tache");
 const bouton = document.getElementById("btn-ajouter");
 const ul = document.getElementById("liste-taches");
